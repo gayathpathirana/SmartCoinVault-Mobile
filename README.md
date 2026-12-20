@@ -184,9 +184,9 @@ Future improvements include:
 
 ## Author
 
-**GAYATH Pathirana**
+**Mr. K.P.G.D.Pathirana**
 
-Computer Science and Technology Undergraduate
+Department of Computer Science & Informatics
 
 Uva Wellassa University of Sri Lanka
 
